@@ -1,4 +1,4 @@
-"""Pillow's Alibi entry, first draft after team review.
+"""Pillow's Alibi entry, revised after team review.
 
 Pillow voice inside the 160-character cap: the defence is the six
 rounds of 'five more minutes' the sleeper asked for.
